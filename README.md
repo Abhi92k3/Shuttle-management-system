@@ -19,7 +19,7 @@ A comprehensive web application for managing university shuttle services, bookin
 1. **Clone the Repository**
 
    ```bash
-   git clone git@github.com:Abhi92k3/Shuttle-management-system.git
+   git clone https://github.com/Abhi92k3/Shuttle-management-system.git
    cd Shuttle-management-system
    ```
 
