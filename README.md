@@ -19,8 +19,8 @@ A comprehensive web application for managing university shuttle services, bookin
 1. **Clone the Repository**
 
    ```bash
-   git clone <repository-url>
-   cd shuttle-management-system
+   git clone git@github.com:Abhi92k3/Shuttle-management-system.git
+   cd Shuttle-management-system
    ```
 
 2. **Install Dependencies**
